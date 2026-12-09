@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#fbf7f0"/>
-  <rect x="0" y="0" width="1200" height="12" fill="#b5352b"/>
-  <text x="80" y="290" font-size="120" font-weight="800" fill="#2b211c" font-family="sans-serif">否极泰来</text>
-  <text x="80" y="440" font-size="120" font-weight="800" fill="#b5352b" font-family="sans-serif">万事开泰</text>
-  <text x="84" y="510" font-size="32" fill="#7a6a5d" font-family="sans-serif">三阳开泰 · 万象更新 — yekaitai.com</text>
+  <rect width="1200" height="630" fill="#221a17"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#d9a441"/>
+  <text x="80" y="290" font-size="120" font-weight="800" fill="#f6efe4" font-family="sans-serif">天黑之后</text>
+  <text x="80" y="440" font-size="120" font-weight="800" fill="#d9a441" font-family="sans-serif">才是主场</text>
+  <text x="84" y="510" font-size="32" fill="#b6a595" font-family="sans-serif">夜开台 · 夜色登场，好戏开台 — yekaitai.com</text>
 </svg>
