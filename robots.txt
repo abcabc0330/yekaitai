@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yekaitai.com/sitemap.xml
